@@ -1,0 +1,641 @@
+learner_id,registration_date,cohort,course,age,attendance_percent,assessment_score,status,device_access
+L206,2025-08-16,Cohort 3,Statistics,42,58.1,64.8,Active,Shared laptop
+L062,2026-03-14,Cohort 6,Power BI,24,69.6,70.6,Ongoing,Phone only
+L072,2025-10-23,Cohort 4,SQL,30,79.9,64.5,Active,Unknown
+L199,2025-04-06,Cohort 1,Excel,24,81.6,57.6,Completed,Own laptop
+L303,2025-08-29,Cohort 3,Statistics,32,73.6,57.9,Completed,Phone only
+L092,2025-08-28,Cohort 3,Data Storytelling,28,79.5,,Active,Unknown
+L057,2026-01-14,Cohort 5,Statistics,28,51.8,98.0,Dropped,Shared laptop
+L099,2026-01-09,Cohort 5,SQL,32,90.8,78.3,Completed,Shared laptop
+L249,2025-04-12,Cohort 1,SQL,39,66.5,55.9,Active,Own laptop
+L350,2026-01-09,Cohort 5,Python,34,62.7,98.0,Ongoing,Own laptop
+L013,2025-03-29,Cohort 1,Statistics,31,45.0,70.2,Dropped,Shared laptop
+L014,2025-08-17,Cohort 3,SQL,20,93.3,50.7,Completed,Phone only
+L231,2025-04-10,Cohort 1,Statistics,26,63.9,88.4,Active,Shared laptop
+L182,2025-04-10,Cohort 1,Data Storytelling,30,47.5,71.7,Dropped,Shared laptop
+L179,2026-01-19,Cohort 5,Data Storytelling,27,74.5,44.2,Completed,Shared laptop
+L281,2026-01-04,Cohort 5,Power BI,22,60.8,59.7,Active,Shared laptop
+L100,2025-09-01,Cohort 3,SQL,29,50.8,58.7,Dropped,Own laptop
+L122,2026-03-17,Cohort 6,Data Storytelling,28,41.6,54.5,Dropped,Own laptop
+L263,2025-04-07,Cohort 1,Data Storytelling,40,87.0,65.0,Completed,Phone only
+L201,2026-01-11,Cohort 5,Statistics,30,89.6,63.9,Completed,Own laptop
+L141,2026-03-23,Cohort 6,Excel,24,91.5,58.8,Completed,Own laptop
+L148,2026-03-16,Cohort 6,Data Storytelling,33,87.1,63.5,Completed,Own laptop
+L213,2025-11-02,Cohort 4,Data Storytelling,44,53.8,66.0,Dropped,Phone only
+L040,2026-03-12,Cohort 6,Python,37,70.2,46.1,Completed,Phone only
+L050,2025-08-23,Cohort 3,Excel,28,37.8,71.4,Dropped,Shared laptop
+L221,2026-01-08,Cohort 5,Excel,35,59.4,56.8,Active,Unknown
+L129,2025-06-20,Cohort 2,Data Storytelling,33,68.6,53.3,Active,Shared laptop
+L116,2026-03-22,Cohort 6,Python,40,100.0,61.7,Completed,Shared laptop
+L313,2025-04-12,Cohort 1,Power BI,39,52.1,66.4,Dropped,Own laptop
+L299,2026-03-27,Cohort 6,Python,21,59.0,62.7,Active,Shared laptop
+L257,2025-03-31,Cohort 1,Data Storytelling,35,91.6,51.7,Completed,Shared laptop
+L356,2025-06-18,Cohort 2,SQL,38,83.6,56.3,Completed,Shared laptop
+L369,2026-01-04,Cohort 5,Statistics,25,75.9,73.8,Completed,Unknown
+L262,2026-03-15,Cohort 6,SQL,22,60.1,88.1,Active,Phone only
+L141,2026-03-23,Cohort 6,Excel,33,75.1,73.2,Completed,Own laptop
+L374,2026-01-02,Cohort 5,Excel,20,50.2,73.6,Dropped,Phone only
+L287,2026-01-11,Cohort 5,Excel,44,83.2,60.4,Completed,Own laptop
+L256,2025-04-05,Cohort 1,Power BI,34,36.3,52.8,Dropped,Own laptop
+L094,2025-03-31,Cohort 1,Data Storytelling,41,68.6,28.6,Active,Phone only
+L157,2026-03-23,Cohort 6,SQL,42,45.3,50.2,Dropped,Own laptop
+L105,2025-06-14,Cohort 2,Data Storytelling,22,83.8,62.1,Completed,Shared laptop
+L296,2026-03-17,Cohort 6,Data Storytelling,33,100.0,45.1,Completed,Own laptop
+L298,2025-12-31,Cohort 5,Statistics,27,50.0,56.7,Dropped,Shared laptop
+L035,2025-04-08,Cohort 1,Data Storytelling,23,75.1,63.5,Active,Phone only
+L127,2025-10-25,Cohort 4,Statistics,23,52.3,55.6,Dropped,Own laptop
+L271,2025-04-03,Cohort 1,Python,21,96.0,80.1,Completed,Shared laptop
+L174,2025-06-21,Cohort 2,SQL,44,72.6,50.9,Active,Own laptop
+L211,2025-06-07,Cohort 2,Data Storytelling,34,69.0,53.9,Active,Shared laptop
+L165,2026-01-02,Cohort 5,Statistics,34,92.5,,Active,Shared laptop
+L161,2025-11-03,Cohort 4,SQL,19,60.1,60.7,Active,Phone only
+L041,2025-04-03,Cohort 1,Excel,44,80.3,46.7,Completed,Phone only
+L176,2025-08-17,Cohort 3,Statistics,25,68.1,35.7,Active,Own laptop
+L337,2026-03-17,Cohort 6,Excel,33,61.5,79.2,Active,Shared laptop
+L030,2025-04-07,Cohort 1,Unknown,36,52.2,67.8,Dropped,Unknown
+L199,2025-03-31,Cohort 1,Statistics,44,44.1,74.9,Dropped,Own laptop
+L163,2025-10-28,Cohort 4,Python,27,63.7,57.6,Active,Phone only
+L148,2025-06-10,Cohort 2,SQL,22,68.0,77.1,Active,Phone only
+L154,2025-08-19,Cohort 3,SQL,42,76.0,,Completed,Own laptop
+L378,2025-10-22,Cohort 4,Statistics,38,63.4,24.2,Active,Phone only
+L327,2025-04-08,Cohort 1,Power BI,42,70.8,56.3,Ongoing,Shared laptop
+L238,2025-08-19,Cohort 3,Power BI,41,82.6,79.9,Completed,Unknown
+L317,2025-06-19,Cohort 2,Statistics,39,72.4,58.2,Active,Shared laptop
+L022,2025-04-04,Cohort 1,Power BI,24,65.5,53.9,Active,Shared laptop
+L288,2025-09-01,Cohort 3,Data Storytelling,39,75.5,62.6,Active,Own laptop
+L024,2025-06-13,Cohort 2,SQL,26,52.7,94.8,Dropped,Shared laptop
+L349,2025-11-03,Cohort 4,Data Storytelling,38,56.0,69.2,Active,Shared laptop
+L035,2025-04-14,Cohort 1,Power BI,38,74.6,78.3,Completed,Own laptop
+L009,2025-03-29,Cohort 1,Power BI,28,47.8,46.3,Dropped,Shared laptop
+L350,2025-04-03,Cohort 1,Data Storytelling,43,86.1,43.1,Ongoing,Phone only
+L303,2025-04-08,Cohort 1,Power BI,44,57.7,77.2,Active,Unknown
+L377,2026-03-25,Cohort 6,Power BI,23,88.2,76.1,Completed,Shared laptop
+L018,2026-03-22,Cohort 6,Data Storytelling,44,50.6,65.6,Dropped,Phone only
+L107,2026-01-13,Cohort 5,Python,36,100.0,81.4,Completed,Own laptop
+L154,2026-01-09,Cohort 5,Statistics,18,32.8,92.2,Dropped,Shared laptop
+L023,2025-08-20,Cohort 3,Statistics,32,67.8,78.3,Active,Unknown
+L323,2025-06-09,Cohort 2,Data Storytelling,24,97.1,73.4,Completed,Shared laptop
+L096,2025-06-08,Cohort 2,SQL,24,69.1,69.3,Active,Own laptop
+L326,2025-06-18,Cohort 2,Statistics,36,91.7,57.9,Completed,Own laptop
+L180,2025-03-26,Cohort 1,Excel,42,59.8,81.2,Active,Shared laptop
+L273,2026-01-12,Cohort 5,SQL,22,73.8,68.1,Completed,Own laptop
+L278,2026-03-14,Cohort 6,Power BI,24,66.1,63.2,Active,Own laptop
+L194,2026-01-04,Cohort 5,Data Storytelling,19,83.3,72.9,Completed,Phone only
+L253,2025-06-17,Cohort 2,Python,20,82.1,65.4,Completed,Own laptop
+L237,2026-01-08,Cohort 5,Power BI,45,57.5,44.7,Ongoing,Shared laptop
+L313,2025-08-23,Cohort 3,Statistics,41,92.1,80.1,Active,Own laptop
+L130,2026-01-06,Cohort 5,Unknown,19,75.8,47.4,Completed,Own laptop
+L220,2026-03-25,Cohort 6,SQL,28,61.2,50.1,Active,Phone only
+L327,2025-04-10,Cohort 1,Data Storytelling,37,90.6,,Completed,Shared laptop
+L288,2026-01-10,Cohort 5,Python,33,73.7,74.3,Completed,Own laptop
+L029,2026-01-01,Cohort 5,Excel,35,90.7,62.2,Completed,Shared laptop
+L195,2026-03-29,Cohort 6,Power BI,33,48.2,75.4,Dropped,Own laptop
+L027,2025-06-15,Cohort 2,Excel,26,58.2,42.9,Active,Shared laptop
+L088,2026-03-18,Cohort 6,Excel,34,58.6,76.3,Active,Shared laptop
+L215,2026-03-13,Cohort 6,Statistics,24,80.7,65.5,Completed,Shared laptop
+L128,2025-08-27,Cohort 3,Excel,38,75.2,98.0,Completed,Own laptop
+L301,2025-08-13,Cohort 3,Power BI,30,51.5,,Dropped,Phone only
+L115,2025-04-02,Cohort 1,Python,38,58.2,67.3,Active,Phone only
+L101,2026-01-19,Cohort 5,Data Storytelling,28,69.0,,Active,Shared laptop
+L158,2026-01-10,Cohort 5,Python,38,86.0,61.7,Completed,Own laptop
+L038,2026-03-11,Cohort 6,Statistics,20,73.5,72.8,Completed,Shared laptop
+L090,2026-03-15,Cohort 6,Unknown,29,56.5,58.7,Active,Phone only
+L029,2025-10-30,Cohort 4,Statistics,37,20.0,52.2,Dropped,Unknown
+L007,2025-08-27,Cohort 3,SQL,30,73.5,37.1,Active,Own laptop
+L134,2025-08-19,Cohort 3,Python,19,100.0,50.8,Completed,Own laptop
+L145,2025-11-02,Cohort 4,Data Storytelling,21,70.6,58.7,Completed,Own laptop
+L333,2025-10-27,Cohort 4,Python,36,73.5,80.1,Active,Own laptop
+L323,2025-06-14,Cohort 2,SQL,34,61.2,84.3,Active,Shared laptop
+L125,2025-06-21,Cohort 2,Data Storytelling,44,71.6,55.9,Active,Own laptop
+L373,2026-01-05,Cohort 5,Data Storytelling,24,63.1,,Active,Shared laptop
+L046,2026-01-04,Cohort 5,Statistics,29,84.4,80.8,Active,Own laptop
+L061,2025-04-03,Cohort 1,Statistics,37,65.9,,Ongoing,Shared laptop
+L360,2025-10-28,Cohort 4,Statistics,23,37.7,85.0,Dropped,Shared laptop
+L183,2026-01-01,Cohort 5,Python,24,55.0,41.1,Dropped,Phone only
+L028,2025-08-18,Cohort 3,Statistics,24,64.5,64.2,Active,Own laptop
+L260,2025-06-05,Cohort 2,Power BI,45,81.3,,Completed,Shared laptop
+L116,2026-03-23,Cohort 6,Python,32,43.3,73.5,Dropped,Shared laptop
+L246,2025-08-17,Cohort 3,Power BI,38,63.6,64.5,Active,Shared laptop
+L338,2025-11-01,Cohort 4,Statistics,45,87.8,56.6,Completed,Shared laptop
+L228,2025-06-11,Cohort 2,Data Storytelling,34,87.8,46.8,Active,Phone only
+L209,2026-03-17,Cohort 6,Python,25,75.1,46.5,Completed,Shared laptop
+L224,2026-03-11,Cohort 6,Statistics,26,90.4,49.8,Completed,Phone only
+L095,2026-01-08,Cohort 5,Power BI,41,72.4,98.0,Completed,Phone only
+L092,2026-01-06,Cohort 5,Power BI,41,86.9,52.5,Completed,Shared laptop
+L257,2025-10-22,Cohort 4,Excel,42,61.4,55.2,Active,Shared laptop
+L115,2025-06-19,Cohort 2,Excel,36,62.2,38.1,Active,Own laptop
+L046,2025-12-31,Cohort 5,Power BI,18,100.0,41.8,Active,Phone only
+L099,2025-10-26,Cohort 4,SQL,28,51.3,95.1,Dropped,Shared laptop
+L047,2025-06-11,Cohort 2,SQL,38,100.0,66.8,Completed,Phone only
+L106,2025-08-29,Cohort 3,Excel,43,81.7,63.6,Completed,Own laptop
+L083,2025-09-01,Cohort 3,Data Storytelling,37,83.4,81.6,Completed,Phone only
+L058,2025-03-31,Cohort 1,Statistics,40,79.7,39.5,Completed,Phone only
+L191,2025-08-16,Cohort 3,SQL,38,63.7,82.5,Active,Shared laptop
+L012,2025-11-04,Cohort 4,Excel,28,77.5,74.4,Completed,Phone only
+L127,2025-04-01,Cohort 1,Power BI,23,69.4,38.3,Active,Shared laptop
+L125,2026-01-11,Cohort 5,Excel,44,91.9,60.4,Completed,Own laptop
+L010,2026-03-26,Cohort 6,Python,36,84.8,63.6,Completed,Shared laptop
+L347,2025-04-11,Cohort 1,Statistics,40,74.5,53.0,Completed,Own laptop
+L287,2025-06-06,Cohort 2,Statistics,31,68.1,82.3,Active,Shared laptop
+L053,2025-03-28,Cohort 1,SQL,27,83.1,56.7,Active,Unknown
+L021,2025-04-01,Cohort 1,Excel,39,77.1,95.0,Completed,Shared laptop
+L156,2025-10-31,Cohort 4,Data Storytelling,44,81.3,51.1,Completed,Unknown
+L151,2026-03-18,Cohort 6,Excel,38,66.8,53.0,Active,Shared laptop
+L212,2025-04-04,Cohort 1,Python,28,69.9,50.4,Active,Shared laptop
+L311,2025-04-06,Cohort 1,Data Storytelling,20,59.4,32.7,Active,Shared laptop
+L002,2025-06-05,Cohort 2,Statistics,31,45.5,78.8,Dropped,Own laptop
+L134,2026-03-29,Cohort 6,Statistics,45,75.5,86.6,Completed,Phone only
+L087,2025-06-16,Cohort 2,Power BI,37,68.7,60.3,Active,Phone only
+L087,2025-11-08,Cohort 4,Power BI,12,88.3,41.7,Completed,Shared laptop
+L278,2026-01-11,Cohort 5,Python,23,70.5,53.8,Completed,Shared laptop
+L144,2025-12-31,Cohort 5,Python,28,61.4,82.3,Ongoing,Shared laptop
+L148,2025-03-31,Cohort 1,Data Storytelling,35,100.0,60.0,Completed,Phone only
+L252,2026-03-20,Cohort 6,Data Storytelling,21,74.5,84.9,Completed,Unknown
+L309,2025-06-13,Cohort 2,SQL,26,71.1,80.4,Completed,Unknown
+L104,2026-01-04,Cohort 5,SQL,27,53.0,89.7,Dropped,Own laptop
+L287,2025-08-23,Cohort 3,SQL,27,80.4,69.4,Completed,Own laptop
+L168,2026-03-13,Cohort 6,Power BI,25,63.6,70.3,Active,Phone only
+L280,2025-04-04,Cohort 1,Data Storytelling,25,80.3,48.8,Completed,Shared laptop
+L096,2026-03-28,Cohort 6,Statistics,18,85.6,74.7,Completed,Own laptop
+L190,2025-10-30,Cohort 4,Python,41,49.9,73.5,Dropped,Shared laptop
+L363,2025-10-26,Cohort 4,Power BI,21,92.3,46.3,Completed,Unknown
+L148,2025-06-21,Cohort 2,Python,19,69.0,49.4,Active,Own laptop
+L259,2025-08-19,Cohort 3,Statistics,38,100.0,49.1,Completed,Own laptop
+L124,2026-03-13,Cohort 6,Statistics,34,74.3,,Active,Unknown
+L336,2025-04-13,Cohort 1,SQL,42,72.5,87.3,Active,Own laptop
+L287,2025-08-26,Cohort 3,Statistics,27,73.4,94.0,Active,Own laptop
+L373,2026-03-15,Cohort 6,SQL,30,100.0,60.8,Completed,Shared laptop
+L217,2025-06-10,Cohort 2,Python,19,79.8,80.2,Active,Shared laptop
+L098,2026-01-05,Cohort 5,Data Storytelling,34,87.4,72.6,Active,Shared laptop
+L082,2025-04-07,Cohort 1,Statistics,21,73.6,60.3,Completed,Phone only
+L071,2026-03-19,Cohort 6,Power BI,35,77.8,71.3,Active,Own laptop
+L201,2025-10-26,Cohort 4,SQL,29,61.7,33.1,Active,Shared laptop
+L086,2025-08-21,Cohort 3,Python,31,84.6,78.1,Completed,Own laptop
+L269,2025-06-15,Cohort 2,Power BI,34,100.0,63.8,Completed,Phone only
+L160,2025-03-27,Cohort 1,SQL,25,65.4,53.9,Active,Own laptop
+L349,2025-08-25,Cohort 3,Data Storytelling,23,69.1,28.8,Active,Own laptop
+L141,2025-08-22,Cohort 3,Excel,38,54.0,48.0,Dropped,Phone only
+L009,2026-01-06,Cohort 5,SQL,39,60.3,70.8,Active,Shared laptop
+L137,2025-06-11,Cohort 2,Power BI,20,51.9,58.0,Dropped,Shared laptop
+L174,2026-01-09,Cohort 5,SQL,43,86.7,52.5,Completed,Unknown
+L087,2026-03-16,Cohort 6,SQL,32,93.0,58.9,Completed,Shared laptop
+L344,2026-03-25,Cohort 6,Power BI,20,78.8,,Completed,Unknown
+L265,2025-03-28,Cohort 1,Data Storytelling,22,84.5,73.4,Completed,Phone only
+L134,2025-08-23,Cohort 3,Excel,29,97.0,49.9,Active,Own laptop
+L037,2026-03-18,Cohort 6,Python,19,72.4,76.8,Active,Shared laptop
+L054,2025-03-29,Cohort 1,SQL,25,100.0,52.9,Completed,Shared laptop
+L161,2026-03-13,Cohort 6,Statistics,38,100.0,51.4,Completed,Shared laptop
+L323,2025-06-12,Cohort 2,Power BI,39,69.1,64.1,Active,Shared laptop
+L194,2025-11-03,Cohort 4,Python,39,76.7,57.7,Completed,Shared laptop
+L244,2025-03-27,Cohort 1,Data Storytelling,30,100.0,47.0,Completed,Shared laptop
+L336,2025-03-26,Cohort 1,Excel,39,80.8,67.8,Completed,Shared laptop
+L310,2026-01-15,Cohort 5,Data Storytelling,31,50.2,44.1,Dropped,Own laptop
+L284,2026-03-19,Cohort 6,SQL,38,50.9,64.9,Dropped,Shared laptop
+L288,2025-11-10,Cohort 4,Power BI,35,86.7,72.3,Completed,Shared laptop
+L008,2025-08-31,Cohort 3,Python,18,44.2,69.6,Dropped,Own laptop
+L119,2025-04-10,Cohort 1,Python,32,96.0,36.0,Completed,Own laptop
+L034,2025-06-10,Cohort 2,Python,36,90.6,83.8,Completed,Own laptop
+L110,2025-08-24,Cohort 3,Python,25,55.2,63.3,Ongoing,Shared laptop
+L046,2025-06-19,Cohort 2,Data Storytelling,24,77.8,35.6,Active,Shared laptop
+L229,2025-03-29,Cohort 1,Excel,21,74.7,69.6,Completed,Shared laptop
+L359,2025-11-02,Cohort 4,Excel,35,96.6,92.4,Completed,Shared laptop
+L081,2025-06-06,Cohort 2,Statistics,30,64.8,77.1,Active,Own laptop
+L019,2025-04-10,Cohort 1,Data Storytelling,22,53.9,44.2,Dropped,Shared laptop
+L074,2025-04-08,Cohort 1,Statistics,24,83.7,46.0,Completed,Shared laptop
+L339,2025-06-08,Cohort 2,SQL,19,73.5,65.3,Active,Phone only
+L367,2025-08-18,Cohort 3,Python,39,74.1,57.7,Completed,Shared laptop
+L262,2025-08-19,Cohort 3,Power BI,23,48.9,63.7,Dropped,Own laptop
+L163,2026-03-14,Cohort 6,Statistics,22,59.5,96.3,Active,Own laptop
+L045,2026-03-19,Cohort 6,Statistics,35,37.4,68.5,Dropped,Own laptop
+L162,2025-10-23,Cohort 4,Excel,32,92.1,48.2,Completed,Shared laptop
+L209,2026-03-15,Cohort 6,SQL,34,43.5,77.9,Dropped,Shared laptop
+L148,2026-01-11,Cohort 5,Python,28,100.0,67.7,Completed,Shared laptop
+L230,2025-10-27,Cohort 4,Data Storytelling,37,64.2,98.0,Active,Own laptop
+L285,2025-10-31,Cohort 4,Data Storytelling,22,54.7,71.8,Dropped,Shared laptop
+L285,2025-11-07,Cohort 4,Python,33,75.1,89.7,Completed,Own laptop
+L251,2025-08-22,Cohort 3,SQL,25,78.4,77.7,Completed,Own laptop
+L009,2026-03-28,Cohort 6,Python,24,72.9,67.8,Active,Own laptop
+L355,2026-03-14,Cohort 6,Excel,24,92.4,38.7,Completed,Shared laptop
+L350,2025-03-27,Cohort 1,Statistics,21,74.4,66.7,Completed,Phone only
+L157,2026-01-09,Cohort 5,Data Storytelling,21,73.6,67.1,Completed,Own laptop
+L297,2026-01-08,Cohort 5,Data Storytelling,35,94.3,76.8,Completed,Phone only
+L296,2025-10-22,Cohort 4,Data Storytelling,33,89.3,65.2,Active,Shared laptop
+L102,2025-03-27,Cohort 1,Data Storytelling,42,60.6,90.4,Active,Phone only
+L316,2025-06-08,Cohort 2,Excel,40,99.4,67.3,Active,Shared laptop
+L168,2025-06-23,Cohort 2,SQL,25,90.4,59.2,Active,Phone only
+L191,2025-06-04,Cohort 2,Excel,40,53.6,85.1,Dropped,Phone only
+L039,2025-10-29,Cohort 4,Excel,39,46.7,82.8,Dropped,Own laptop
+L047,2025-10-22,Cohort 4,Statistics,41,66.9,58.8,Active,Phone only
+L022,2025-10-22,Cohort 4,Data Storytelling,22,76.9,92.5,Completed,Shared laptop
+L363,2025-10-29,Cohort 4,Python,24,53.9,45.6,Dropped,Shared laptop
+L344,2025-10-28,Cohort 4,Excel,36,76.8,54.3,Completed,Own laptop
+L044,2025-11-10,Cohort 4,SQL,36,82.3,72.0,Completed,Phone only
+L092,2025-11-01,Cohort 4,Python,18,77.7,65.6,Completed,Phone only
+L299,2026-03-20,Cohort 6,Data Storytelling,22,51.0,37.8,Dropped,Own laptop
+L100,2025-04-05,Cohort 1,Excel,39,74.4,76.6,Completed,Phone only
+L269,2025-06-20,Cohort 2,Python,26,69.0,59.5,Active,Phone only
+L069,2025-06-18,Cohort 2,SQL,21,76.3,57.0,Completed,Own laptop
+L310,2025-11-06,Cohort 4,Excel,39,85.9,,Completed,Shared laptop
+L250,2025-10-30,Cohort 4,Python,19,74.6,68.7,Completed,Shared laptop
+L243,2025-06-17,Cohort 2,Data Storytelling,29,52.2,56.9,Dropped,Unknown
+L145,2025-11-03,Cohort 4,Power BI,29,59.3,,Active,Own laptop
+L239,2026-03-28,Cohort 6,Python,35,89.7,54.8,Completed,Own laptop
+L372,2025-12-31,Cohort 5,SQL,44,100.0,51.3,Active,Phone only
+L237,2026-03-19,Cohort 6,Data Storytelling,34,95.0,73.6,Completed,Shared laptop
+L007,2026-01-13,Cohort 5,Power BI,29,48.9,46.2,Dropped,Phone only
+L018,2025-04-10,Cohort 1,Data Storytelling,19,67.3,76.0,Active,Shared laptop
+L178,2025-06-05,Cohort 2,Statistics,25,85.2,72.2,Completed,Own laptop
+L165,2025-06-05,Cohort 2,Data Storytelling,39,82.3,58.5,Completed,Phone only
+L251,2025-03-27,Cohort 1,Statistics,32,54.2,53.5,Dropped,Own laptop
+L234,2025-06-15,Cohort 2,Data Storytelling,29,83.5,66.3,Completed,Own laptop
+L091,2025-06-04,Cohort 2,Data Storytelling,45,64.7,79.3,Active,Own laptop
+L062,2026-01-15,Cohort 5,Data Storytelling,32,78.3,61.0,Completed,Phone only
+L317,2025-06-09,Cohort 2,Excel,27,57.4,54.7,Active,Own laptop
+L088,2025-08-21,Cohort 3,Power BI,33,77.1,61.0,Completed,Shared laptop
+L202,2025-11-09,Cohort 4,Python,39,71.4,64.2,Completed,Shared laptop
+L334,2025-06-17,Cohort 2,Power BI,18,64.7,88.5,Active,Phone only
+L346,2025-11-09,Cohort 4,Excel,27,85.0,60.2,Completed,Own laptop
+L041,2025-08-17,Cohort 3,Statistics,28,63.7,60.8,Active,Phone only
+L078,2025-04-10,Cohort 1,Statistics,23,66.9,68.8,Active,Shared laptop
+L310,2025-06-17,Cohort 2,Data Storytelling,26,79.7,51.9,Completed,Phone only
+L134,2025-11-03,Cohort 4,Excel,37,98.3,76.7,Completed,Own laptop
+L155,2026-03-27,Cohort 6,Power BI,26,87.8,73.9,Completed,Own laptop
+L061,2025-03-29,Cohort 1,Statistics,33,71.1,55.6,Completed,Shared laptop
+L173,2025-10-26,Cohort 4,SQL,20,54.6,35.1,Dropped,Own laptop
+L324,2025-03-29,Cohort 1,Python,33,87.7,78.4,Active,Shared laptop
+L005,2026-01-19,Cohort 5,Statistics,25,72.2,69.5,Active,Own laptop
+L288,2026-03-28,Cohort 6,Statistics,21,100.0,27.8,Active,Unknown
+L173,2026-03-23,Cohort 6,Statistics,24,37.1,43.3,Dropped,Own laptop
+L296,2025-08-26,Cohort 3,Python,29,57.2,76.7,Active,Unknown
+L075,2025-11-08,Cohort 4,Python,20,55.1,59.8,Active,Own laptop
+L286,2026-03-16,Cohort 6,SQL,23,89.3,65.8,Completed,Shared laptop
+L136,2025-04-03,Cohort 1,Power BI,31,88.0,65.9,Completed,Shared laptop
+L331,2025-11-09,Cohort 4,Excel,20,73.8,77.8,Completed,Own laptop
+L140,2026-03-19,Cohort 6,Data Storytelling,29,53.7,,Dropped,Unknown
+L213,2025-10-30,Cohort 4,Statistics,35,53.1,74.4,Dropped,Phone only
+L256,2026-03-17,Cohort 6,Excel,28,76.9,97.4,Completed,Shared laptop
+L035,2025-06-06,Cohort 2,Python,22,73.5,55.3,Active,Shared laptop
+L024,2025-04-07,Cohort 1,SQL,23,54.7,69.3,Dropped,Own laptop
+L035,2026-01-13,Cohort 5,Python,34,55.6,62.5,Active,Shared laptop
+L308,2025-10-27,Cohort 4,SQL,39,82.8,64.2,Completed,Own laptop
+L128,2025-06-17,Cohort 2,Excel,42,80.1,57.2,Active,Unknown
+L287,2026-03-22,Cohort 6,Statistics,45,26.6,76.4,Dropped,Unknown
+L045,2026-01-17,Cohort 5,Data Storytelling,30,85.6,60.9,Completed,Own laptop
+L296,2025-09-01,Cohort 3,SQL,24,59.0,60.8,Active,Phone only
+L107,2026-03-12,Cohort 6,Data Storytelling,27,91.6,37.4,Completed,Own laptop
+L006,2026-03-22,Cohort 6,Data Storytelling,25,72.5,69.1,Completed,Own laptop
+L078,2025-10-28,Cohort 4,Python,34,100.0,68.1,Completed,Shared laptop
+L119,2025-09-01,Cohort 3,SQL,25,67.3,39.9,Ongoing,Shared laptop
+L305,2026-01-13,Cohort 5,SQL,43,84.4,57.0,Active,Shared laptop
+L204,2025-06-06,Cohort 2,SQL,23,74.0,64.8,Completed,Own laptop
+L099,2025-10-28,Cohort 4,Power BI,38,69.1,36.0,Active,Shared laptop
+L374,2025-08-29,Cohort 3,Excel,40,88.2,98.0,Completed,Phone only
+L369,2025-08-28,Cohort 3,Statistics,25,89.0,44.3,Completed,Shared laptop
+L121,2026-03-28,Cohort 6,Excel,41,88.8,67.4,Completed,Phone only
+L201,2025-11-09,Cohort 4,Statistics,27,63.9,50.0,Ongoing,Shared laptop
+L188,2025-06-12,Cohort 2,Python,45,54.2,73.6,Dropped,Phone only
+L244,2025-10-31,Cohort 4,SQL,26,23.2,83.2,Dropped,Phone only
+L144,2025-04-12,Cohort 1,SQL,25,60.0,55.5,Active,Own laptop
+L054,2026-01-08,Cohort 5,Power BI,38,65.0,54.2,Active,Own laptop
+L337,2026-03-13,Cohort 6,Python,45,89.7,73.2,Completed,Shared laptop
+L033,2025-04-05,Cohort 1,Power BI,36,73.1,61.3,Completed,Own laptop
+L175,2025-06-12,Cohort 2,Python,21,76.3,58.9,Completed,Shared laptop
+L209,2026-03-11,Cohort 6,Power BI,26,62.8,73.0,Active,Own laptop
+L134,2026-03-19,Cohort 6,Power BI,39,66.2,65.5,Active,Shared laptop
+L346,2026-01-18,Cohort 5,Data Storytelling,38,78.4,79.6,Completed,Phone only
+L186,2025-06-17,Cohort 2,Python,34,59.4,79.5,Active,Own laptop
+L331,2026-01-19,Cohort 5,Excel,45,52.9,,Dropped,Own laptop
+L125,2025-03-26,Cohort 1,Statistics,45,65.5,61.5,Active,Own laptop
+L257,2025-10-26,Cohort 4,Data Storytelling,37,69.4,68.6,Active,Own laptop
+L025,2025-10-23,Cohort 4,SQL,28,59.3,85.8,Active,Own laptop
+L315,2025-08-21,Cohort 3,Excel,38,92.5,,Completed,Own laptop
+L030,2025-03-29,Cohort 1,Python,27,83.9,82.8,Active,Shared laptop
+L105,2025-06-19,Cohort 2,Power BI,26,66.0,26.8,Active,Phone only
+L218,2025-11-07,Cohort 4,Data Storytelling,28,73.9,58.1,Completed,Phone only
+L345,2025-11-08,Cohort 4,Statistics,23,80.9,83.5,Completed,Own laptop
+L143,2025-06-06,Cohort 2,Power BI,39,58.7,37.1,Active,Own laptop
+L328,2026-01-07,Cohort 5,Data Storytelling,42,78.3,87.8,Completed,Own laptop
+L253,2025-06-09,Cohort 2,Statistics,28,54.3,59.1,Dropped,Own laptop
+L237,2025-08-18,Cohort 3,SQL,41,50.3,93.6,Dropped,Shared laptop
+L080,2025-06-13,Cohort 2,Statistics,42,40.6,86.4,Dropped,Own laptop
+L367,2026-01-04,Cohort 5,SQL,39,100.0,,Completed,Unknown
+L315,2025-04-13,Cohort 1,Power BI,42,70.5,98.0,Completed,Phone only
+L331,2025-06-19,Cohort 2,SQL,39,67.6,59.0,Active,Own laptop
+L023,2026-01-19,Cohort 5,Excel,26,65.9,82.2,Active,Phone only
+L276,2025-06-16,Cohort 2,Power BI,40,20.0,28.5,Dropped,Phone only
+L118,2025-11-06,Cohort 4,Statistics,39,72.8,38.2,Completed,Phone only
+L097,2025-06-17,Cohort 2,Data Storytelling,44,76.2,96.3,Completed,Own laptop
+L027,2025-06-14,Cohort 2,Excel,30,75.6,52.0,Completed,Phone only
+L013,2026-03-26,Cohort 6,Data Storytelling,30,79.5,77.5,Completed,Shared laptop
+L318,2026-03-14,Cohort 6,Data Storytelling,37,75.7,42.9,Active,Shared laptop
+L191,2026-03-22,Cohort 6,Data Storytelling,36,97.2,71.9,Completed,Shared laptop
+L299,2025-04-08,Cohort 1,Statistics,32,42.3,56.0,Dropped,Own laptop
+L103,2026-01-02,Cohort 5,Python,22,73.7,76.8,Completed,Shared laptop
+L025,2026-01-16,Cohort 5,Power BI,27,74.5,50.2,Completed,Phone only
+L149,2025-06-11,Cohort 2,SQL,28,68.4,75.1,Active,Unknown
+L065,2026-01-10,Cohort 5,Excel,41,98.0,54.0,Completed,Shared laptop
+L095,2025-04-04,Cohort 1,Statistics,39,50.1,61.4,Dropped,Own laptop
+L301,2026-01-07,Cohort 5,Statistics,36,77.0,76.0,Completed,Own laptop
+L136,2025-11-08,Cohort 4,Power BI,20,70.9,52.6,Completed,Phone only
+L095,2025-11-07,Cohort 4,Excel,39,92.2,66.8,Completed,Shared laptop
+L191,2026-01-07,Cohort 5,SQL,41,52.2,89.3,Dropped,Shared laptop
+L216,2025-11-07,Cohort 4,Statistics,30,56.8,55.8,Active,Own laptop
+L243,2025-04-02,Cohort 1,SQL,37,75.7,83.0,Active,Shared laptop
+L293,2025-10-31,Cohort 4,Excel,38,100.0,54.5,Completed,Shared laptop
+L008,2025-11-08,Cohort 4,Statistics,41,81.3,76.7,Completed,Shared laptop
+L249,2025-08-17,Cohort 3,Power BI,24,70.5,44.5,Completed,Unknown
+L033,2025-06-14,Cohort 2,Statistics,22,80.3,66.6,Completed,Unknown
+L372,2025-10-28,Cohort 4,SQL,45,68.7,84.6,Active,Shared laptop
+L135,2026-03-26,Cohort 6,Power BI,34,84.2,59.4,Completed,Phone only
+L095,2025-10-23,Cohort 4,Statistics,44,70.4,68.7,Completed,Own laptop
+L295,2025-08-15,Cohort 3,Excel,19,74.3,61.3,Completed,Own laptop
+L356,2026-01-18,Cohort 5,Statistics,18,66.3,23.5,Active,Shared laptop
+L070,2026-01-19,Cohort 5,Statistics,37,52.1,70.3,Dropped,Phone only
+L303,2025-11-08,Cohort 4,Statistics,38,39.0,50.8,Dropped,Own laptop
+L370,2025-04-08,Cohort 1,Data Storytelling,31,81.4,81.9,Completed,Phone only
+L059,2025-08-14,Cohort 3,SQL,35,79.1,82.5,Active,Own laptop
+L351,2025-04-10,Cohort 1,Excel,42,57.8,76.8,Active,Shared laptop
+L090,2026-03-18,Cohort 6,Excel,39,86.0,66.1,Completed,Phone only
+L052,2025-12-31,Cohort 5,Statistics,33,62.9,50.8,Active,Own laptop
+L090,2025-10-23,Cohort 4,Power BI,38,76.2,16.4,Completed,Unknown
+L274,2025-08-25,Cohort 3,Power BI,36,42.5,72.9,Dropped,Own laptop
+L369,2025-06-05,Cohort 2,Python,36,89.2,54.9,Completed,Shared laptop
+L334,2025-06-12,Cohort 2,Statistics,40,47.9,72.2,Dropped,Shared laptop
+L216,2025-10-22,Cohort 4,Excel,23,87.6,63.3,Completed,Phone only
+L203,2025-10-23,Cohort 4,Python,40,54.1,65.2,Dropped,Shared laptop
+L316,2026-03-25,Cohort 6,Statistics,45,75.3,80.0,Completed,Phone only
+L246,2026-03-14,Cohort 6,Power BI,32,77.3,53.7,Completed,Own laptop
+L363,2025-08-23,Cohort 3,Excel,25,84.7,73.9,Completed,Own laptop
+L013,2026-01-18,Cohort 5,Unknown,22,49.1,49.8,Dropped,Shared laptop
+L023,2026-01-19,Cohort 5,Excel,38,68.3,54.1,Active,Shared laptop
+L378,2025-08-25,Cohort 3,SQL,29,80.4,51.9,Active,Own laptop
+L140,2026-03-12,Cohort 6,Python,41,74.2,59.6,Completed,Own laptop
+L218,2025-06-22,Cohort 2,Python,22,73.8,78.2,Completed,Shared laptop
+L079,2025-03-28,Cohort 1,Excel,19,73.1,71.2,Completed,Own laptop
+L256,2026-01-05,Cohort 5,Statistics,37,72.9,,Completed,Shared laptop
+L139,2025-06-04,Cohort 2,Power BI,39,58.4,44.3,Ongoing,Shared laptop
+L163,2026-01-14,Cohort 5,Data Storytelling,41,79.1,84.0,Completed,Own laptop
+L130,2026-03-16,Cohort 6,Power BI,38,72.4,59.4,Completed,Unknown
+L204,2026-03-28,Cohort 6,Statistics,40,83.2,76.9,Completed,Shared laptop
+L375,2025-03-29,Cohort 1,Power BI,20,91.3,66.5,Completed,Shared laptop
+L301,2025-04-14,Cohort 1,Excel,28,76.6,59.3,Ongoing,Phone only
+L115,2026-01-14,Cohort 5,Data Storytelling,19,83.6,34.2,Completed,Phone only
+L291,2026-01-13,Cohort 5,Excel,40,78.6,48.1,Completed,Own laptop
+L017,2026-03-18,Cohort 6,Statistics,37,86.7,70.9,Completed,Phone only
+L221,2025-10-26,Cohort 4,Python,39,32.9,77.4,Dropped,Phone only
+L161,2025-08-27,Cohort 3,Statistics,33,88.6,49.0,Completed,Unknown
+L240,2026-01-07,Cohort 5,Statistics,43,95.8,59.3,Completed,Shared laptop
+L007,2025-06-11,Cohort 2,Statistics,30,49.7,47.3,Dropped,Own laptop
+L048,2025-10-26,Cohort 4,SQL,20,89.1,67.5,Completed,Own laptop
+L300,2026-03-27,Cohort 6,Power BI,27,79.5,50.1,Completed,Phone only
+L242,2026-03-27,Cohort 6,Statistics,30,34.1,84.4,Dropped,Shared laptop
+L108,2026-03-25,Cohort 6,Excel,44,80.2,84.3,Completed,Phone only
+L207,2025-04-09,Cohort 1,Python,29,90.6,53.6,Active,Shared laptop
+L113,2026-01-16,Cohort 5,Python,18,61.7,94.8,Active,Phone only
+L167,2026-03-16,Cohort 6,Python,26,100.0,69.7,Completed,Own laptop
+L027,2026-01-14,Cohort 5,Excel,42,73.5,62.3,Active,Unknown
+L035,2026-01-04,Cohort 5,Power BI,30,30.1,70.1,Dropped,Phone only
+L258,2025-08-21,Cohort 3,Statistics,20,91.3,67.2,Completed,Shared laptop
+L102,2026-01-10,Cohort 5,Excel,23,100.0,58.6,Completed,Phone only
+L091,2026-03-24,Cohort 6,Statistics,26,57.1,54.7,Active,Phone only
+L292,2025-11-03,Cohort 4,Statistics,24,78.6,39.2,Active,Own laptop
+L195,2025-08-22,Cohort 3,SQL,22,67.2,79.0,Active,Phone only
+L051,2025-09-01,Cohort 3,Python,45,72.7,44.3,Active,Phone only
+L062,2025-10-22,Cohort 4,Power BI,24,88.4,38.7,Completed,Shared laptop
+L114,2026-03-18,Cohort 6,Statistics,36,86.4,54.4,Active,Own laptop
+L189,2026-03-18,Cohort 6,Data Storytelling,24,90.0,46.1,Completed,Phone only
+L236,2026-01-18,Cohort 5,Statistics,21,93.9,72.5,Completed,Own laptop
+L355,2025-04-13,Cohort 1,Power BI,28,64.7,75.2,Active,Own laptop
+L050,2025-10-26,Cohort 4,Data Storytelling,23,55.6,65.4,Active,Own laptop
+L305,2026-01-06,Cohort 5,Statistics,35,66.0,52.8,Active,Phone only
+L170,2025-11-08,Cohort 4,Data Storytelling,23,89.6,91.7,Completed,Own laptop
+L292,2025-10-22,Cohort 4,Python,24,37.4,79.2,Dropped,Shared laptop
+L033,2025-06-06,Cohort 2,Data Storytelling,24,74.2,64.7,Completed,Shared laptop
+L307,2025-08-20,Cohort 3,Statistics,42,48.7,77.9,Dropped,Shared laptop
+L190,2026-01-15,Cohort 5,Python,41,75.7,67.5,Completed,Own laptop
+L083,2026-01-15,Cohort 5,Python,20,81.8,42.3,Active,Shared laptop
+L292,2026-03-12,Cohort 6,Unknown,41,84.8,43.0,Completed,Own laptop
+L148,2025-04-07,Cohort 1,Data Storytelling,19,45.5,43.2,Dropped,Phone only
+L351,2025-10-25,Cohort 4,Statistics,22,73.4,74.4,Active,Phone only
+L142,2026-01-11,Cohort 5,Data Storytelling,19,100.0,81.5,Completed,Phone only
+L377,2025-06-08,Cohort 2,SQL,34,62.7,70.0,Active,Shared laptop
+L079,2026-03-28,Cohort 6,SQL,39,75.2,53.6,Active,Phone only
+L379,2026-01-03,Cohort 5,Excel,32,41.3,57.8,Dropped,Own laptop
+L324,2026-01-17,Cohort 5,Power BI,26,71.5,69.1,Completed,Shared laptop
+L165,2026-03-14,Cohort 6,Power BI,36,98.9,81.8,Active,Own laptop
+L073,2025-08-16,Cohort 3,Excel,35,100.0,,Completed,Own laptop
+L256,2025-10-24,Cohort 4,Data Storytelling,44,67.5,71.5,Active,Shared laptop
+L080,2026-03-13,Cohort 6,Statistics,37,100.0,76.5,Completed,Own laptop
+L315,2025-11-03,Cohort 4,Python,29,63.7,68.2,Active,Shared laptop
+L138,2025-10-30,Cohort 4,Excel,31,79.0,54.2,Completed,Shared laptop
+L298,2025-06-08,Cohort 2,Python,40,93.1,51.2,Completed,Own laptop
+L302,2025-03-29,Cohort 1,Excel,28,77.7,62.0,Completed,Own laptop
+L364,2026-03-12,Cohort 6,Python,29,90.2,77.6,Completed,Own laptop
+L375,2025-08-23,Cohort 3,Python,43,68.5,72.0,Active,Shared laptop
+L268,2025-06-15,Cohort 2,Power BI,36,80.1,34.8,Active,Shared laptop
+L041,2025-06-10,Cohort 2,Power BI,44,65.1,,Active,Phone only
+L284,2025-10-25,Cohort 4,Statistics,37,52.2,67.8,Dropped,Own laptop
+L264,2025-04-12,Cohort 1,Power BI,45,64.6,73.0,Active,Own laptop
+L243,2025-08-15,Cohort 3,SQL,33,86.9,54.1,Completed,Phone only
+L130,2026-03-15,Cohort 6,Excel,43,84.7,80.0,Completed,Own laptop
+L229,2025-08-31,Cohort 3,Statistics,31,84.2,72.3,Completed,Shared laptop
+L319,2026-01-11,Cohort 5,Excel,27,73.5,68.5,Completed,Own laptop
+L268,2026-01-11,Cohort 5,Excel,31,73.2,66.4,Completed,Shared laptop
+L070,2025-08-20,Cohort 3,SQL,42,69.3,61.5,Active,Shared laptop
+L041,2025-06-10,Cohort 2,Statistics,43,54.3,88.9,Dropped,Phone only
+L120,2025-03-27,Cohort 1,Excel,26,100.0,,Completed,Unknown
+L086,2025-06-08,Cohort 2,Python,20,75.4,71.6,Completed,Own laptop
+L019,2025-11-07,Cohort 4,Statistics,39,77.0,97.7,Active,Own laptop
+L298,2026-03-18,Cohort 6,Python,37,71.4,64.3,Completed,Own laptop
+L333,2025-11-01,Cohort 4,Python,29,59.8,57.4,Active,Phone only
+L121,2026-03-24,Cohort 6,Excel,43,51.6,91.0,Dropped,Shared laptop
+L003,2026-03-27,Cohort 6,Excel,20,84.5,76.4,Completed,Own laptop
+L082,2026-01-04,Cohort 5,Data Storytelling,33,66.9,42.1,Active,Phone only
+L290,2025-10-31,Cohort 4,Statistics,35,65.8,70.2,Active,Shared laptop
+L112,2026-03-12,Cohort 6,SQL,27,81.7,44.7,Active,Own laptop
+L019,2025-08-21,Cohort 3,Data Storytelling,31,64.9,82.6,Active,Shared laptop
+L365,2025-08-29,Cohort 3,Statistics,41,34.8,64.4,Dropped,Unknown
+L024,2025-08-27,Cohort 3,Data Storytelling,38,57.0,93.6,Active,Shared laptop
+L366,2026-03-26,Cohort 6,Data Storytelling,33,98.5,38.3,Completed,Own laptop
+L241,2025-10-22,Cohort 4,SQL,41,72.9,35.8,Completed,Phone only
+L169,2026-03-28,Cohort 6,Statistics,37,87.8,59.5,Completed,Unknown
+L034,2025-08-26,Cohort 3,SQL,37,71.4,54.4,Completed,Shared laptop
+L229,2025-04-05,Cohort 1,Statistics,25,94.3,56.2,Completed,Phone only
+L049,2026-03-25,Cohort 6,Excel,45,84.8,67.4,Completed,Shared laptop
+L219,2025-11-01,Cohort 4,Python,38,74.8,60.2,Completed,Phone only
+L036,2026-01-14,Cohort 5,SQL,43,57.0,88.9,Active,Shared laptop
+L061,2025-08-19,Cohort 3,Excel,26,57.7,76.5,Active,Phone only
+L020,2026-03-15,Cohort 6,Data Storytelling,42,60.5,15.0,Active,Own laptop
+L015,2025-09-01,Cohort 3,Excel,25,95.0,86.9,Active,Shared laptop
+L025,2025-08-30,Cohort 3,SQL,44,81.0,37.7,Active,Own laptop
+L060,2026-01-15,Cohort 5,Statistics,45,61.5,36.5,Active,Shared laptop
+L242,2026-01-02,Cohort 5,Python,45,61.3,52.2,Active,Shared laptop
+L164,2025-04-13,Cohort 1,Data Storytelling,36,96.0,68.4,Completed,Phone only
+L204,2026-01-08,Cohort 5,Power BI,25,64.9,58.3,Active,Phone only
+L030,2026-01-10,Cohort 5,Statistics,28,74.6,39.3,Completed,Phone only
+L158,2025-08-19,Cohort 3,Python,33,90.2,65.3,Completed,Phone only
+L082,2025-08-24,Cohort 3,Excel,21,68.8,,Active,Own laptop
+L240,2026-03-13,Cohort 6,Python,18,54.1,73.9,Dropped,Phone only
+L262,2026-03-26,Cohort 6,Python,18,74.3,68.4,Completed,Shared laptop
+L023,2026-03-13,Cohort 6,Power BI,39,55.0,78.0,Dropped,Shared laptop
+L294,2025-11-02,Cohort 4,SQL,18,81.3,73.8,Completed,Shared laptop
+L322,2025-10-25,Cohort 4,Statistics,28,100.0,33.9,Completed,Shared laptop
+L225,2025-04-11,Cohort 1,Python,22,70.2,75.3,Completed,Shared laptop
+L069,2025-08-22,Cohort 3,Python,39,70.1,75.1,Completed,Own laptop
+L002,2025-10-28,Cohort 4,Data Storytelling,36,43.1,55.2,Dropped,Own laptop
+L051,2025-06-08,Cohort 2,Python,25,62.1,70.9,Active,Phone only
+L120,2025-06-06,Cohort 2,Python,43,69.9,57.9,Active,Phone only
+L032,2025-04-08,Cohort 1,Power BI,25,65.3,48.5,Active,Own laptop
+L365,2025-08-25,Cohort 3,SQL,27,86.9,47.1,Completed,Phone only
+L335,2026-03-26,Cohort 6,Statistics,33,59.2,62.7,Active,Own laptop
+L211,2025-04-07,Cohort 1,Statistics,28,72.5,39.1,Completed,Shared laptop
+L149,2025-08-29,Cohort 3,Python,31,63.9,77.3,Active,Own laptop
+L368,2025-04-14,Cohort 1,Excel,29,82.2,56.6,Completed,Shared laptop
+L303,2025-04-12,Cohort 1,SQL,18,70.2,28.7,Active,Own laptop
+L266,2025-06-15,Cohort 2,Power BI,24,68.7,60.7,Active,Shared laptop
+L140,2025-04-02,Cohort 1,Power BI,19,68.4,84.5,Active,Own laptop
+L158,2025-10-25,Cohort 4,Python,19,55.8,62.6,Active,Shared laptop
+L140,2026-01-06,Cohort 5,Power BI,38,74.7,80.7,Completed,Phone only
+L325,2025-08-13,Cohort 3,Statistics,19,74.3,60.0,Completed,Shared laptop
+L354,2025-10-23,Cohort 4,Statistics,33,74.0,43.9,Completed,Own laptop
+L213,2026-01-17,Cohort 5,SQL,36,20.0,48.1,Dropped,Phone only
+L262,2025-04-04,Cohort 1,Statistics,18,100.0,57.3,Active,Phone only
+L025,2025-04-08,Cohort 1,Statistics,24,85.4,47.0,Completed,Phone only
+L277,2025-06-18,Cohort 2,SQL,32,59.0,67.8,Active,Phone only
+L265,2026-03-14,Cohort 6,Statistics,21,71.2,78.7,Completed,Phone only
+L159,2026-01-16,Cohort 5,Data Storytelling,23,63.1,68.7,Active,Own laptop
+L172,2025-06-13,Cohort 2,Statistics,27,85.8,80.7,Completed,Own laptop
+L024,2026-01-05,Cohort 5,Python,20,60.4,47.6,Active,Phone only
+L140,2025-04-10,Cohort 1,SQL,44,54.9,65.8,Dropped,Phone only
+L308,2026-01-04,Cohort 5,Power BI,41,95.1,74.4,Completed,Shared laptop
+L177,2026-03-16,Cohort 6,Excel,41,55.9,71.9,Active,Unknown
+L191,2025-04-12,Cohort 1,Excel,40,94.2,,Completed,Own laptop
+L291,2025-06-13,Cohort 2,Power BI,40,88.6,62.0,Completed,Phone only
+L311,2025-06-19,Cohort 2,Data Storytelling,34,100.0,46.2,Completed,Shared laptop
+L193,2025-06-23,Cohort 2,Statistics,25,85.4,47.3,Active,Shared laptop
+L154,2025-06-23,Cohort 2,Excel,28,43.1,50.1,Dropped,Own laptop
+L187,2025-06-23,Cohort 2,Power BI,29,46.1,76.7,Dropped,Own laptop
+L106,2025-11-02,Cohort 4,Power BI,39,100.0,41.8,Active,Shared laptop
+L255,2026-01-12,Cohort 5,SQL,35,64.7,,Active,Phone only
+L379,2026-01-10,Cohort 5,Python,30,48.2,37.0,Dropped,Own laptop
+L300,2025-04-07,Cohort 1,Excel,38,80.0,,Active,Own laptop
+L309,2025-06-11,Cohort 2,Excel,26,49.0,74.4,Dropped,Own laptop
+L351,2026-01-08,Cohort 5,SQL,18,62.1,54.5,Active,Shared laptop
+L095,2025-08-27,Cohort 3,Python,27,74.1,90.9,Completed,Shared laptop
+L171,2025-08-18,Cohort 3,Python,21,83.5,88.7,Completed,Own laptop
+L345,2026-03-19,Cohort 6,Data Storytelling,28,76.2,84.4,Completed,Unknown
+L335,2025-11-09,Cohort 4,Power BI,19,62.4,55.3,Active,Own laptop
+L320,2025-06-23,Cohort 2,Excel,19,81.5,71.2,Completed,Phone only
+L362,2025-08-27,Cohort 3,Data Storytelling,23,93.9,41.9,Completed,Phone only
+L147,2026-03-12,Cohort 6,SQL,45,83.4,46.3,Completed,Own laptop
+L075,2025-08-25,Cohort 3,Power BI,29,63.3,51.1,Active,Own laptop
+L203,2026-03-19,Cohort 6,Data Storytelling,24,66.4,45.4,Active,Phone only
+L376,2026-01-13,Cohort 5,Power BI,18,100.0,35.1,Completed,Own laptop
+L222,2025-12-31,Cohort 5,Statistics,34,83.6,53.7,Completed,Own laptop
+L360,2026-01-07,Cohort 5,Power BI,20,70.6,89.3,Completed,Own laptop
+L013,2025-06-13,Cohort 2,Statistics,25,80.7,51.9,Completed,Phone only
+L252,2025-06-15,Cohort 2,Statistics,20,77.0,75.3,Completed,Phone only
+L356,2026-03-22,Cohort 6,Statistics,32,100.0,54.8,Active,Shared laptop
+L110,2026-03-22,Cohort 6,Excel,22,59.9,57.0,Active,Phone only
+L061,2025-06-07,Cohort 2,SQL,26,74.1,49.3,Completed,Own laptop
+L031,2025-11-06,Cohort 4,Power BI,28,39.2,75.7,Dropped,Unknown
+L327,2025-12-31,Cohort 5,Python,37,67.6,41.4,Active,Own laptop
+L312,2025-04-04,Cohort 1,Python,19,53.6,69.1,Dropped,Shared laptop
+L177,2026-03-14,Cohort 6,Excel,36,66.6,63.5,Active,Shared laptop
+L016,2025-08-25,Cohort 3,Data Storytelling,32,66.8,67.0,Active,Phone only
+L061,2025-08-29,Cohort 3,Power BI,28,57.1,68.4,Active,Phone only
+L243,2025-10-22,Cohort 4,SQL,36,68.7,83.3,Active,Phone only
+L059,2025-11-06,Cohort 4,Power BI,28,85.5,98.0,Completed,Own laptop
+L155,2025-06-04,Cohort 2,Power BI,36,69.9,55.3,Active,Phone only
+L280,2025-10-31,Cohort 4,Statistics,41,100.0,70.4,Completed,Phone only
+L210,2025-08-27,Cohort 3,SQL,23,100.0,50.7,Completed,Shared laptop
+L190,2026-03-21,Cohort 6,Statistics,32,71.8,92.9,Completed,Shared laptop
+L116,2025-04-03,Cohort 1,Statistics,34,69.3,43.1,Active,Own laptop
+L160,2025-10-26,Cohort 4,Statistics,33,72.9,66.9,Active,Own laptop
+L128,2026-01-02,Cohort 5,Python,39,56.1,71.0,Active,Own laptop
+L304,2025-10-25,Cohort 4,Python,33,57.4,76.0,Active,Phone only
+L094,2025-06-04,Cohort 2,Excel,42,75.3,57.5,Completed,Own laptop
+L283,2026-03-13,Cohort 6,SQL,41,59.7,64.1,Active,Own laptop
+L320,2025-08-13,Cohort 3,SQL,45,45.8,66.4,Dropped,Shared laptop
+L292,2026-03-28,Cohort 6,SQL,45,55.1,52.2,Active,Phone only
+L270,2025-11-08,Cohort 4,SQL,38,73.7,49.9,Completed,Own laptop
+L118,2026-03-28,Cohort 6,Excel,45,89.5,67.0,Completed,Shared laptop
+L277,2025-09-01,Cohort 3,SQL,29,66.3,74.4,Active,Own laptop
+L096,2026-01-11,Cohort 5,Power BI,32,54.2,81.2,Dropped,Shared laptop
+L331,2025-08-26,Cohort 3,Python,22,58.9,67.2,Active,Own laptop
+L328,2026-03-15,Cohort 6,Power BI,44,85.1,57.7,Completed,Unknown
+L327,2025-06-11,Cohort 2,Data Storytelling,21,70.6,72.4,Completed,Shared laptop
+L145,2025-08-15,Cohort 3,Power BI,39,63.6,57.8,Active,Phone only
+L379,2026-03-16,Cohort 6,Data Storytelling,19,83.5,87.6,Completed,Shared laptop
+L344,2026-01-02,Cohort 5,SQL,26,94.8,68.5,Active,Own laptop
+L257,2025-08-13,Cohort 3,Python,37,40.0,93.5,Dropped,Own laptop
+L262,2026-01-09,Cohort 5,SQL,43,100.0,80.5,Completed,Own laptop
+L316,2025-06-18,Cohort 2,Python,40,77.7,77.4,Completed,Own laptop
+L241,2026-01-01,Cohort 5,Statistics,21,97.4,72.4,Completed,Unknown
+L206,2025-08-21,Cohort 3,Statistics,25,43.6,77.8,Dropped,Shared laptop
+L050,2025-04-11,Cohort 1,SQL,42,76.1,31.7,Completed,Shared laptop
+L328,2026-01-14,Cohort 5,Power BI,24,81.8,53.2,Completed,Phone only
+L089,2025-06-19,Cohort 2,Statistics,45,88.8,48.7,Completed,Own laptop
+L110,2025-12-31,Cohort 5,Data Storytelling,18,55.6,40.7,Active,Shared laptop
+L111,2025-04-10,Cohort 1,Power BI,26,49.0,63.2,Dropped,Shared laptop
+L078,2025-06-17,Cohort 2,Excel,39,73.3,65.9,Completed,Own laptop
+L371,2025-10-30,Cohort 4,Data Storytelling,21,93.9,79.2,Completed,Phone only
+L011,2026-01-12,Cohort 5,Excel,36,100.0,82.9,Completed,Shared laptop
+L229,2025-10-26,Cohort 4,Excel,43,100.0,87.6,Completed,Own laptop
+L021,2026-01-15,Cohort 5,Python,18,60.9,98.0,Active,Own laptop
+L342,2025-03-28,Cohort 1,SQL,42,100.0,55.4,Completed,Phone only
+L224,2026-01-17,Cohort 5,Statistics,40,100.0,69.3,Completed,Own laptop
+L224,2026-01-02,Cohort 5,Statistics,28,93.2,60.9,Completed,Shared laptop
+L376,2025-08-29,Cohort 3,SQL,26,55.5,61.3,Active,Shared laptop
+L196,2025-08-20,Cohort 3,Power BI,36,88.7,85.7,Completed,Shared laptop
+L072,2025-10-23,Cohort 4,Python,36,88.1,55.9,Completed,Shared laptop
+L119,2025-08-21,Cohort 3,Power BI,34,49.4,63.9,Dropped,Own laptop
+L313,2025-10-25,Cohort 4,Statistics,18,90.0,64.6,Completed,Own laptop
+L181,2025-08-28,Cohort 3,Data Storytelling,28,38.3,47.7,Dropped,Own laptop
+L273,2025-04-01,Cohort 1,Statistics,28,77.1,71.6,Completed,Shared laptop
+L314,2025-08-22,Cohort 3,Data Storytelling,34,80.5,52.1,Completed,Phone only
+L230,2026-01-03,Cohort 5,Statistics,38,29.1,58.5,Dropped,Phone only
+L019,2025-10-31,Cohort 4,Excel,32,46.8,70.3,Dropped,Own laptop
+L215,2025-06-21,Cohort 2,Data Storytelling,21,92.4,41.5,Active,Own laptop
+L379,2026-01-04,Cohort 5,Statistics,35,86.8,38.7,Completed,Unknown
+L004,2026-01-11,Cohort 5,SQL,38,67.1,48.6,Active,Own laptop
+L133,2026-01-12,Cohort 5,Excel,43,61.3,71.2,Active,Own laptop
+L379,2025-04-12,Cohort 1,Python,35,66.2,45.8,Active,Own laptop
+L361,2025-11-02,Cohort 4,Power BI,36,76.5,71.8,Completed,Phone only
+L143,2025-06-08,Cohort 2,Data Storytelling,38,74.9,67.7,Completed,Shared laptop
+L313,2025-04-01,Cohort 1,Statistics,23,58.3,70.1,Active,Own laptop
+L116,2025-11-04,Cohort 4,SQL,31,90.9,72.9,Completed,Phone only
+L180,2025-08-16,Cohort 3,SQL,44,81.7,65.7,Completed,Phone only
+L132,2025-10-28,Cohort 4,Data Storytelling,35,68.5,97.6,Active,Shared laptop
+L365,2026-03-28,Cohort 6,Data Storytelling,36,74.9,44.6,Completed,Shared laptop
+L305,2025-11-07,Cohort 4,Excel,37,78.8,60.9,Completed,Own laptop
+L003,2025-06-04,Cohort 2,Excel,39,56.8,67.6,Active,Shared laptop
+L093,2025-08-27,Cohort 3,Statistics,30,74.5,57.1,Completed,Own laptop
+L058,2025-04-10,Cohort 1,Statistics,44,79.7,60.6,Completed,Own laptop
+L292,2025-11-04,Cohort 4,Power BI,33,82.0,38.1,Completed,Own laptop
+L100,2025-08-18,Cohort 3,Data Storytelling,30,85.1,58.3,Active,Own laptop
+L220,2025-03-31,Cohort 1,Data Storytelling,25,71.2,47.4,Completed,Own laptop
+L129,2026-01-17,Cohort 5,SQL,24,88.8,65.1,Completed,Shared laptop
+L331,2025-04-04,Cohort 1,Statistics,35,88.7,51.3,Completed,Unknown
+L263,2025-03-26,Cohort 1,Data Storytelling,22,72.0,53.1,Completed,Phone only
+L137,2025-06-12,Cohort 2,Python,39,73.5,43.9,Completed,Unknown
+L299,2025-08-16,Cohort 3,Excel,30,63.6,75.8,Active,Shared laptop
+L282,2025-09-01,Cohort 3,Data Storytelling,44,76.2,65.4,Ongoing,Own laptop
+L002,2025-06-09,Cohort 2,Statistics,32,81.7,84.8,Completed,Shared laptop
+L277,2025-10-31,Cohort 4,SQL,23,80.1,58.3,Completed,Own laptop
+L308,2026-01-01,Cohort 5,Python,25,54.0,75.7,Dropped,Phone only
+L174,2025-04-02,Cohort 1,Statistics,19,85.8,35.3,Completed,Shared laptop
+L126,2025-08-28,Cohort 3,Excel,19,86.4,54.5,Completed,Shared laptop
+L137,2026-01-11,Cohort 5,Python,43,28.9,79.3,Dropped,Own laptop
+L307,2025-04-12,Cohort 1,SQL,31,93.5,43.8,Completed,Unknown
+L235,2026-03-19,Cohort 6,Data Storytelling,28,97.5,53.1,Active,Shared laptop
+L054,2026-03-30,Cohort 6,Data Storytelling,20,44.7,79.6,Dropped,Own laptop
+L287,2025-04-04,Cohort 1,Power BI,22,54.9,98.0,Dropped,Own laptop
+L280,2026-01-03,Cohort 5,Python,26,46.3,55.8,Dropped,Unknown
+L344,2025-10-24,Cohort 4,Python,27,81.6,46.3,Completed,Own laptop
+L351,2025-06-21,Cohort 2,Data Storytelling,21,100.0,52.6,Completed,Phone only
+L368,2026-03-30,Cohort 6,Excel,28,63.6,56.1,Active,Shared laptop
+L304,2025-10-31,Cohort 4,Statistics,36,65.8,45.9,Active,Own laptop
+L117,2025-11-05,Cohort 4,Statistics,31,51.0,74.3,Dropped,Shared laptop
+L298,2025-08-15,Cohort 3,SQL,32,58.4,80.5,Active,Shared laptop
+L322,2025-08-31,Cohort 3,Power BI,38,80.8,41.9,Completed,Shared laptop
